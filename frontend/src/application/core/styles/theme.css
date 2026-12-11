@@ -1,0 +1,15 @@
+@theme {
+  --font-sans: 'Onest Variable', 'Onest', ui-sans-serif, system-ui, sans-serif;
+  --color-paper: #f7f6fb;
+  --color-paper-deep: #ece9f4;
+  --color-card: #ffffff;
+  --color-ink: #191524;
+  --color-ink-soft: #2b2538;
+  --color-muted: #6f6a7d;
+  --color-line: #e2deea;
+  --color-accent: #5b42bd;
+  --color-accent-deep: #45308f;
+  --color-accent-soft: #efebfa;
+  --color-lilac: #e8e3f5;
+  --radius-card: 1.5rem;
+}

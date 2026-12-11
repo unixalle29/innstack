@@ -1,0 +1,122 @@
+---
+networks:
+  innstack-network:
+    name: innstack-network
+    driver: bridge
+
+volumes:
+  postgres-data:
+    driver: local
+    external: false
+
+services:
+  postgres:
+    image: dockerhub.timeweb.cloud/postgres:15
+    restart: unless-stopped
+    networks:
+      - innstack-network
+    environment:
+      POSTGRES_USER:                            ${DATABASE_USER:-postgres}
+      POSTGRES_PASSWORD:                        ${DATABASE_PASSWORD:-postgres}
+      POSTGRES_DB:                              ${DATABASE_NAME:-innstack}
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "${DATABASE_USER:-postgres}", "-d", "${DATABASE_NAME:-innstack}"]
+
+  migration:
+    build: ./backend
+    command: ["innstack", "migration", "apply-database-migrations"]
+    networks:
+      - innstack-network
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      DATABASE_USER:                            ${DATABASE_USER:-postgres}
+      DATABASE_PASSWORD:                        ${DATABASE_PASSWORD:-postgres}
+      DATABASE_NAME:                            ${DATABASE_NAME:-innstack}
+      DATABASE_HOST:                            ${DATABASE_HOST:-postgres}
+      DATABASE_PORT:                            ${DATABASE_PORT:-5432}
+
+  frontend:
+    build: ./frontend
+    restart: unless-stopped
+    networks:
+      - innstack-network
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1/"]
+    labels:
+      traefik.enable: true
+      traefik.docker.network: innstack-network
+
+      traefik.http.services.innstack-frontend.loadbalancer.server.port: 80
+      traefik.http.routers.innstack-frontend.entrypoints: "${TRAEFIK_ENTRYPOINTS:-websecure}"
+      traefik.http.routers.innstack-frontend.priority: 10
+      traefik.http.routers.innstack-frontend.rule: "Host(`${TRAEFIK_HOST:-innstack.unixalle.ru}`)"
+      traefik.http.routers.innstack-frontend.tls.certresolver: le
+
+  backend:
+    build: ./backend
+    restart: unless-stopped
+    networks:
+      - innstack-network
+    command: ["innstack", "server", "serve-http", "--host", "0.0.0.0", "--port", "8000", "--workers", "${UVICORN_WORKERS:-4}"]
+    depends_on:
+      postgres:
+        condition: service_healthy
+      migration:
+        condition: service_completed_successfully
+    environment:
+      DATABASE_USER:                            ${DATABASE_USER:-postgres}
+      DATABASE_PASSWORD:                        ${DATABASE_PASSWORD:-postgres}
+      DATABASE_NAME:                            ${DATABASE_NAME:-innstack}
+      DATABASE_HOST:                            ${DATABASE_HOST:-postgres}
+      DATABASE_PORT:                            ${DATABASE_PORT:-5432}
+      DATABASE_POOL_SIZE:                       ${DATABASE_POOL_SIZE:-5}
+      DATABASE_MAX_OVERFLOW:                    ${DATABASE_MAX_OVERFLOW:-10}
+      DATABASE_POOL_TIMEOUT:                    ${DATABASE_POOL_TIMEOUT:-30}
+      DATABASE_POOL_RECYCLE:                    ${DATABASE_POOL_RECYCLE:-1800}
+      UVICORN_WORKERS:                          ${UVICORN_WORKERS:-4}
+      DADATA_HOST:                              ${DADATA_HOST:-https://suggestions.dadata.ru}
+      DADATA_API_KEY:                           ${DADATA_API_KEY:-}
+      MEDIA_STORAGE_BACKEND:                    ${MEDIA_STORAGE_BACKEND:-s3}
+      S3_ENDPOINT_URL:                          ${S3_ENDPOINT_URL:-https://s3.amazonaws.com}
+      S3_ACCESS_KEY:                            ${S3_ACCESS_KEY:-}
+      S3_SECRET_KEY:                            ${S3_SECRET_KEY:-}
+      S3_BUCKET:                                ${S3_BUCKET:-innstack}
+      S3_REGION:                                ${S3_REGION:-us-east-1}
+      MEDIA_DOWNLOAD_URL_TTL_SECONDS:           ${MEDIA_DOWNLOAD_URL_TTL_SECONDS:-300}
+      MEDIA_LOCAL_STORAGE_PATH:                 ${MEDIA_LOCAL_STORAGE_PATH:-/app/media}
+      AUTH_TOKEN_SECRET:                        ${AUTH_TOKEN_SECRET:-super_secret}
+      AUTH_TOKEN_ALGORITHM:                     ${AUTH_TOKEN_ALGORITHM:-HS256}
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://127.0.0.1:8000/ready"]
+    labels:
+      traefik.enable: true
+      traefik.docker.network: innstack-network
+
+      traefik.http.routers.innstack-api.service: innstack-backend
+      traefik.http.services.innstack-backend.loadbalancer.server.port: 8000
+      traefik.http.routers.innstack-api.entrypoints: "${TRAEFIK_ENTRYPOINTS:-websecure}"
+      traefik.http.routers.innstack-api.priority: 100
+      traefik.http.routers.innstack-api.rule: "Host(`${TRAEFIK_HOST:-innstack.unixalle.ru}`) && PathPrefix(`/api`)"
+      traefik.http.routers.innstack-api.tls.certresolver: le
+
+      traefik.http.routers.innstack-docs.service: innstack-backend
+      traefik.http.routers.innstack-docs.entrypoints: "${TRAEFIK_ENTRYPOINTS:-websecure}"
+      traefik.http.routers.innstack-docs.priority: 100
+      traefik.http.routers.innstack-docs.rule: "Host(`${TRAEFIK_HOST:-innstack.unixalle.ru}`) && (PathPrefix(`/docs`) || PathPrefix(`/redoc`) || PathPrefix(`/openapi.json`))"
+      traefik.http.routers.innstack-docs.tls.certresolver: le
+
+      traefik.http.routers.innstack-health.service: innstack-backend
+      traefik.http.routers.innstack-health.entrypoints: "${TRAEFIK_ENTRYPOINTS:-websecure}"
+      traefik.http.routers.innstack-health.priority: 100
+      traefik.http.routers.innstack-health.rule: "Host(`${TRAEFIK_HOST:-innstack.unixalle.ru}`) && (Path(`/healthy`) || Path(`/ready`) || Path(`/ready/dependencies`))"
+      traefik.http.routers.innstack-health.tls.certresolver: le
+
+      traefik.http.routers.innstack-metrics.service: innstack-backend
+      traefik.http.routers.innstack-metrics.entrypoints: "${TRAEFIK_ENTRYPOINTS:-websecure}"
+      traefik.http.routers.innstack-metrics.priority: 100
+      traefik.http.routers.innstack-metrics.rule: "Host(`${TRAEFIK_HOST:-innstack.unixalle.ru}`) && PathPrefix(`/metrics`)"
+      traefik.http.routers.innstack-metrics.tls.certresolver: le

@@ -1,0 +1,32 @@
+ingress:
+  enabled: true
+  host: innstack.unixalle.ru
+  ingressClassName: nginx
+  paths:
+    - path: /
+      pathType: Prefix
+      service: frontend
+    - path: /api
+      pathType: Prefix
+      service: backend
+    - path: /docs
+      pathType: Prefix
+      service: backend
+    - path: /redoc
+      pathType: Prefix
+      service: backend
+    - path: /openapi.json
+      pathType: Exact
+      service: backend
+    - path: /healthy
+      pathType: Exact
+      service: backend
+    - path: /ready
+      pathType: Exact
+      service: backend
+    - path: /ready/dependencies
+      pathType: Exact
+      service: backend
+    - path: /metrics
+      pathType: Prefix
+      service: backend

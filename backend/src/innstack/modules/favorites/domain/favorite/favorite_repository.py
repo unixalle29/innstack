@@ -1,0 +1,19 @@
+from abc import ABC, abstractmethod
+from uuid import UUID
+
+from innstack.modules.favorites.domain.favorite.favorite import Favorite
+
+
+class FavoriteRepository(ABC):
+    @abstractmethod
+    async def save(self, favorite: Favorite) -> None: ...
+    @abstractmethod
+    async def delete(self, favorite: Favorite) -> None: ...
+    @abstractmethod
+    async def find_by_id(self, favorite_id: UUID) -> Favorite | None: ...
+    @abstractmethod
+    async def find_by_account_and_room(self, account_id: UUID, room_id: UUID) -> Favorite | None: ...
+    @abstractmethod
+    async def exists_by_account_and_room(self, account_id: UUID, room_id: UUID) -> bool: ...
+    @abstractmethod
+    async def list_by_account_id(self, account_id: UUID) -> list[Favorite]: ...

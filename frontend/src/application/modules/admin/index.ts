@@ -1,0 +1,7 @@
+export { AdminGate, AdminLayout } from './layout/admin-layout'
+export { AdminBookings } from './screens/admin-bookings'
+export { AdminDashboard } from './screens/admin-dashboard'
+export { AdminHotels } from './screens/admin-hotels'
+export { AdminReports } from './screens/admin-reports'
+export { AdminRooms } from './screens/admin-rooms'
+export { AdminUsers } from './screens/admin-users'

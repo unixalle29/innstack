@@ -1,0 +1,67 @@
+replicas: 1
+
+imageName: backend
+imageTag: latest
+
+imagePullSecrets:
+  - name: regcred
+
+command:
+  - innstack
+  - server
+  - serve-http
+  - --host
+  - 0.0.0.0
+  - --port
+  - "8000"
+  - --workers
+  - "4"
+
+service:
+  type: ClusterIP
+  port: 8000
+  targetPort: 8000
+
+probe:
+  path: /ready
+  port: 8000
+
+autoscaling:
+  enabled: true
+  minReplicas: 1
+  maxReplicas: 4
+  targetCPUUtilizationPercentage: 70
+  targetMemoryUtilizationPercentage: 80
+
+resources:
+  requests:
+    cpu: 100m
+    memory: 256Mi
+  limits:
+    cpu: 500m
+    memory: 512Mi
+
+config:
+  DATABASE_HOST: "PostgreSQL host (service name)"
+  DATABASE_PORT: "5432"
+  DATABASE_NAME: "innstack"
+  DATABASE_POOL_SIZE: "5"
+  DATABASE_MAX_OVERFLOW: "10"
+  DATABASE_POOL_TIMEOUT: "30"
+  DATABASE_POOL_RECYCLE: "1800"
+  DADATA_HOST: "https://suggestions.dadata.ru"
+  MEDIA_STORAGE_BACKEND: "s3"
+  S3_ENDPOINT_URL: "https://s3.twcstorage.ru"
+  S3_BUCKET: "innstack"
+  S3_REGION: "ru-1"
+  MEDIA_DOWNLOAD_URL_TTL_SECONDS: "300"
+  MEDIA_LOCAL_STORAGE_PATH: "/app/media"
+  AUTH_TOKEN_ALGORITHM: "HS256"
+
+secret:
+  DATABASE_USER: "PostgreSQL user"
+  DATABASE_PASSWORD: "PostgreSQL password"
+  DADATA_API_KEY: "DaData API key"
+  S3_ACCESS_KEY: "S3 access key"
+  S3_SECRET_KEY: "S3 secret key"
+  AUTH_TOKEN_SECRET: "Authentication token secret"

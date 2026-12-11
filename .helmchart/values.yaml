@@ -1,0 +1,18 @@
+global:
+  imageRegistry: harbor.russoutdoor.ru
+  imageProject: innstack
+  imageTag: latest
+  pullPolicy: IfNotPresent
+  namespace: innstack
+
+frontend:
+  enabled: true
+
+backend:
+  enabled: true
+
+migration:
+  enabled: true
+
+ingress:
+  enabled: true

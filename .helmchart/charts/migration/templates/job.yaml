@@ -1,0 +1,35 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: {{ include "migration.fullname" . }}
+  namespace: {{ .Values.global.namespace | default .Release.Namespace }}
+  labels:
+    {{- include "migration.labels" . | nindent 4 }}
+  annotations:
+    helm.sh/hook: pre-install,pre-upgrade
+    helm.sh/hook-weight: "0"
+    helm.sh/hook-delete-policy: before-hook-creation,hook-succeeded
+    helm.sh/hook-timeout: "600s"
+spec:
+  template:
+    metadata:
+      labels:
+        {{- include "migration.labels" . | nindent 8 }}
+    spec:
+      restartPolicy: OnFailure
+      {{- with .Values.imagePullSecrets }}
+      imagePullSecrets:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      containers:
+        - name: migration
+          image: {{ include "migration.image" . }}
+          imagePullPolicy: {{ .Values.global.pullPolicy }}
+          command: {{ toJson .Values.command }}
+          envFrom:
+            - configMapRef:
+                name: {{ include "migration.fullname" . }}-config
+            - secretRef:
+                name: {{ include "migration.fullname" . }}-secret
+          resources:
+            {{- toYaml .Values.resources | nindent 12 }}
