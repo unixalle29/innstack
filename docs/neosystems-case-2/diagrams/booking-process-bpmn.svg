@@ -1,145 +1,228 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="2160" height="1980" viewBox="0 0 2160 1980" role="img" aria-labelledby="title desc">
-<title id="title">BPMN-схема бронирования, заселения и выезда</title>
-<desc id="desc">Процесс гостиничного бизнеса с ролями гостя, администратора, менеджера и системы.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="2920" height="1390" viewBox="0 0 2920 1390" role="img" aria-labelledby="title desc">
+<title id="title">BPMN-схема реализованного процесса InnStack</title>
+<desc id="desc">Фактический процесс поиска, бронирования, управления бронью и отзывами в InnStack.</desc>
 <defs>
 <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#5B42BD"/></marker>
-<marker id="arrow-muted" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#9A90A6"/></marker>
-<filter id="soft" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#191524" flood-opacity="0.08"/></filter>
-<style>text{font-family:Inter, Onest, 'Segoe UI', sans-serif;} .small{letter-spacing:.02em}</style>
-</defs>
-<rect width="2160" height="1980" fill="#F7F4EC"/>
-<rect x="0" y="0" width="2160" height="120" fill="#191524"/>
-<text x="72" y="43" text-anchor="start" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="34" font-weight="760" fill="#FFFFFF" opacity="1" class="">Гостиничный бизнес · бронирование, заселение и выезд</text>
-<text x="73" y="77" text-anchor="start" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="16" font-weight="450" fill="#CFC7DD" opacity="1" class="">BPMN 2.0 · сквозной процесс с точками принятия решений и зонами ответственности</text>
-<text x="2040" y="42" text-anchor="end" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="14" font-weight="750" fill="#CFC7DD" opacity="1" class="">BPMN 2.0</text>
-<text x="2040" y="67" text-anchor="end" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="13" font-weight="450" fill="#9E93B3" opacity="1" class="">Neosystems · Кейс №2</text>
-<rect x="100" y="190" width="420" height="1700" rx="0" fill="#FFFFFF" stroke="#D8D0C2" stroke-width="1"/>
-<rect x="100" y="190" width="420" height="66" fill="#EEE9FF"/>
-<rect x="100" y="190" width="420" height="66" fill="none" stroke="#7A63D2" stroke-width="2"/>
-<text x="126" y="218" text-anchor="start" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="20" font-weight="750" fill="#191524" opacity="1" class="">Гость</text>
-<text x="126" y="239" text-anchor="start" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="12" font-weight="550" fill="#766E80" opacity="1" class="">выбирает · бронирует · заселяется</text>
-<rect x="540" y="190" width="420" height="1700" rx="0" fill="#FFFFFF" stroke="#D8D0C2" stroke-width="1"/>
-<rect x="540" y="190" width="420" height="66" fill="#EAF6F1"/>
-<rect x="540" y="190" width="420" height="66" fill="none" stroke="#2F7D5B" stroke-width="2"/>
-<text x="566" y="218" text-anchor="start" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="20" font-weight="750" fill="#191524" opacity="1" class="">Администратор</text>
-<text x="566" y="239" text-anchor="start" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="12" font-weight="550" fill="#766E80" opacity="1" class="">проверяет · оформляет · закрывает</text>
-<rect x="980" y="190" width="420" height="1700" rx="0" fill="#FFFFFF" stroke="#D8D0C2" stroke-width="1"/>
-<rect x="980" y="190" width="420" height="66" fill="#FCF2E4"/>
-<rect x="980" y="190" width="420" height="66" fill="none" stroke="#B77926" stroke-width="2"/>
-<text x="1006" y="218" text-anchor="start" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="20" font-weight="750" fill="#191524" opacity="1" class="">Менеджер</text>
-<text x="1006" y="239" text-anchor="start" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="12" font-weight="550" fill="#766E80" opacity="1" class="">тарифы · исключения · отчёты</text>
-<rect x="1420" y="190" width="680" height="1700" rx="0" fill="#FFFFFF" stroke="#D8D0C2" stroke-width="1"/>
-<rect x="1420" y="190" width="680" height="66" fill="#EAF2FA"/>
-<rect x="1420" y="190" width="680" height="66" fill="none" stroke="#3B6E9C" stroke-width="2"/>
-<text x="1446" y="218" text-anchor="start" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="20" font-weight="750" fill="#191524" opacity="1" class="">Система</text>
-<text x="1446" y="239" text-anchor="start" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="12" font-weight="550" fill="#766E80" opacity="1" class="">доступность · статусы · уведомления</text>
-<line x1="520" y1="190" x2="520" y2="1890" stroke="#D8D0C2" stroke-width="1"/>
-<line x1="960" y1="190" x2="960" y2="1890" stroke="#D8D0C2" stroke-width="1"/>
-<line x1="1400" y1="190" x2="1400" y2="1890" stroke="#D8D0C2" stroke-width="1"/>
-<circle cx="310" cy="280" r="22" fill="#FFFFFF" stroke="#5B42BD" stroke-width="2"/>
-<text x="270" y="285" text-anchor="end" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="13" font-weight="750" fill="#766E80" opacity="1" class="">Старт</text>
-<rect x="170" y="306" width="280" height="88" rx="18" fill="#EEE9FF" stroke="#7A63D2" stroke-width="2"/>
-<rect x="170" y="306" width="6" height="88" rx="3" fill="#7A63D2"/>
-<text x="310.0" y="343.96" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="19" font-weight="650" fill="#191524" opacity="1" class="">Выбирает даты,</text>
-<text x="310.0" y="368.96" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="19" font-weight="650" fill="#191524" opacity="1" class="">город и гостей</text>
-<rect x="170" y="456" width="280" height="88" rx="18" fill="#EEE9FF" stroke="#7A63D2" stroke-width="2"/>
-<rect x="170" y="456" width="6" height="88" rx="3" fill="#7A63D2"/>
-<text x="310.0" y="493.96" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="19" font-weight="650" fill="#191524" opacity="1" class="">Меняет даты</text>
-<text x="310.0" y="518.96" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="19" font-weight="650" fill="#191524" opacity="1" class="">или критерии</text>
-<rect x="170" y="606" width="280" height="88" rx="18" fill="#EEE9FF" stroke="#7A63D2" stroke-width="2"/>
-<rect x="170" y="606" width="6" height="88" rx="3" fill="#7A63D2"/>
-<text x="310.0" y="643.96" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="19" font-weight="650" fill="#191524" opacity="1" class="">Выбирает номер</text>
-<text x="310.0" y="668.96" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="19" font-weight="650" fill="#191524" opacity="1" class="">и тариф</text>
-<rect x="170" y="1206" width="280" height="88" rx="18" fill="#EEE9FF" stroke="#7A63D2" stroke-width="2"/>
-<rect x="170" y="1206" width="6" height="88" rx="3" fill="#7A63D2"/>
-<text x="310.0" y="1243.96" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="19" font-weight="650" fill="#191524" opacity="1" class="">Приезжает с</text>
-<text x="310.0" y="1268.96" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="19" font-weight="650" fill="#191524" opacity="1" class="">документами</text>
-<rect x="170" y="1506" width="280" height="88" rx="18" fill="#EEE9FF" stroke="#7A63D2" stroke-width="2"/>
-<rect x="170" y="1506" width="6" height="88" rx="3" fill="#7A63D2"/>
-<text x="310.0" y="1556.46" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="19" font-weight="650" fill="#191524" opacity="1" class="">Выезжает</text>
-<rect x="1600" y="306" width="320" height="88" rx="18" fill="#EAF2FA" stroke="#3B6E9C" stroke-width="2"/>
-<rect x="1600" y="306" width="6" height="88" rx="3" fill="#3B6E9C"/>
-<text x="1760.0" y="343.96" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="19" font-weight="650" fill="#191524" opacity="1" class="">Проверяет доступность</text>
-<text x="1760.0" y="368.96" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="19" font-weight="650" fill="#191524" opacity="1" class="">номерного фонда</text>
-<polygon points="1760,434.0 1826.0,500 1760,566.0 1694.0,500" fill="#FFFFFF" stroke="#3B6E9C" stroke-width="2.5"/>
-<text x="1760" y="495.44" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#191524" opacity="1" class="">Номер</text>
-<text x="1760" y="515.44" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#191524" opacity="1" class="">свободен?</text>
-<rect x="1600" y="606" width="320" height="88" rx="18" fill="#EAF2FA" stroke="#3B6E9C" stroke-width="2"/>
-<rect x="1600" y="606" width="6" height="88" rx="3" fill="#3B6E9C"/>
-<text x="1760.0" y="643.96" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="19" font-weight="650" fill="#191524" opacity="1" class="">Создаёт бронь и</text>
-<text x="1760.0" y="668.96" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="19" font-weight="650" fill="#191524" opacity="1" class="">считает стоимость</text>
-<rect x="1600" y="1056" width="320" height="88" rx="18" fill="#EAF2FA" stroke="#3B6E9C" stroke-width="2"/>
-<rect x="1600" y="1056" width="6" height="88" rx="3" fill="#3B6E9C"/>
-<text x="1760.0" y="1093.96" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="19" font-weight="650" fill="#191524" opacity="1" class="">Подтверждает бронь</text>
-<text x="1760.0" y="1118.96" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="19" font-weight="650" fill="#191524" opacity="1" class="">и уведомляет гостя</text>
-<rect x="1600" y="1356" width="320" height="88" rx="18" fill="#EAF2FA" stroke="#3B6E9C" stroke-width="2"/>
-<rect x="1600" y="1356" width="6" height="88" rx="3" fill="#3B6E9C"/>
-<text x="1760.0" y="1393.96" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="19" font-weight="650" fill="#191524" opacity="1" class="">Статус номера:</text>
-<text x="1760.0" y="1418.96" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="19" font-weight="650" fill="#191524" opacity="1" class="">занят</text>
-<rect x="1600" y="1656" width="320" height="88" rx="18" fill="#EAF2FA" stroke="#3B6E9C" stroke-width="2"/>
-<rect x="1600" y="1656" width="6" height="88" rx="3" fill="#3B6E9C"/>
-<text x="1760.0" y="1693.96" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="19" font-weight="650" fill="#191524" opacity="1" class="">Обновляет статус</text>
-<text x="1760.0" y="1718.96" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="19" font-weight="650" fill="#191524" opacity="1" class="">и отчёт загрузки</text>
-<rect x="610" y="756" width="280" height="88" rx="18" fill="#EAF6F1" stroke="#2F7D5B" stroke-width="2"/>
-<rect x="610" y="756" width="6" height="88" rx="3" fill="#2F7D5B"/>
-<text x="750.0" y="793.96" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="19" font-weight="650" fill="#191524" opacity="1" class="">Проверяет данные</text>
-<text x="750.0" y="818.96" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="19" font-weight="650" fill="#191524" opacity="1" class="">и оплату</text>
-<polygon points="750,884.0 816.0,950 750,1016.0 684.0,950" fill="#FFFFFF" stroke="#3B6E9C" stroke-width="2.5"/>
-<text x="750" y="945.44" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#191524" opacity="1" class="">Данные и</text>
-<text x="750" y="965.44" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#191524" opacity="1" class="">оплата в порядке?</text>
-<rect x="610" y="1206" width="280" height="88" rx="18" fill="#EAF6F1" stroke="#2F7D5B" stroke-width="2"/>
-<rect x="610" y="1206" width="6" height="88" rx="3" fill="#2F7D5B"/>
-<text x="750.0" y="1243.96" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="19" font-weight="650" fill="#191524" opacity="1" class="">Регистрирует</text>
-<text x="750.0" y="1268.96" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="19" font-weight="650" fill="#191524" opacity="1" class="">заезд</text>
-<rect x="610" y="1506" width="280" height="88" rx="18" fill="#EAF6F1" stroke="#2F7D5B" stroke-width="2"/>
-<rect x="610" y="1506" width="6" height="88" rx="3" fill="#2F7D5B"/>
-<text x="750.0" y="1543.96" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="19" font-weight="650" fill="#191524" opacity="1" class="">Закрывает бронь</text>
-<text x="750.0" y="1568.96" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="19" font-weight="650" fill="#191524" opacity="1" class="">и счёт</text>
-<rect x="1050" y="906" width="280" height="88" rx="18" fill="#FCF2E4" stroke="#B77926" stroke-width="2"/>
-<rect x="1050" y="906" width="6" height="88" rx="3" fill="#B77926"/>
-<text x="1190.0" y="943.96" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="19" font-weight="650" fill="#191524" opacity="1" class="">Согласует исключение</text>
-<text x="1190.0" y="968.96" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="19" font-weight="650" fill="#191524" opacity="1" class="">или отмену</text>
-<rect x="1050" y="1756" width="280" height="88" rx="18" fill="#FCF2E4" stroke="#B77926" stroke-width="2"/>
-<rect x="1050" y="1756" width="6" height="88" rx="3" fill="#B77926"/>
-<text x="1190.0" y="1793.96" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="19" font-weight="650" fill="#191524" opacity="1" class="">Смотрит отчёт</text>
-<text x="1190.0" y="1818.96" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="19" font-weight="650" fill="#191524" opacity="1" class="">загрузки</text>
-<path d="M310 288 L310 306" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M450 350 L1600 350" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M1760 394 L1760 442" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M1694 500 L450 500" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<rect x="1052" y="484" width="40" height="26" rx="8" fill="#F7F4EC" stroke="#D8D0C2" stroke-width="1"/>
-<text x="1072" y="502" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="14" font-weight="750" fill="#5B42BD" opacity="1" class="">нет</text>
-<path d="M310 456 L310 394" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M1760 566 L1760 650 L450 650" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<rect x="1090" y="634" width="40" height="26" rx="8" fill="#F7F4EC" stroke="#D8D0C2" stroke-width="1"/>
-<text x="1110" y="652" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="14" font-weight="750" fill="#5B42BD" opacity="1" class="">да</text>
-<path d="M450 650 L1600 650" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M1760 694 L1760 800 L890 800" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M750 844 L750 892" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M816 950 L1050 950" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<rect x="913" y="934" width="40" height="26" rx="8" fill="#F7F4EC" stroke="#D8D0C2" stroke-width="1"/>
-<text x="933" y="952" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="14" font-weight="750" fill="#5B42BD" opacity="1" class="">нет</text>
-<path d="M750 1016 L750 1100 L1600 1100" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<rect x="1080" y="1064" width="40" height="26" rx="8" fill="#F7F4EC" stroke="#D8D0C2" stroke-width="1"/>
-<text x="1100" y="1082" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="14" font-weight="750" fill="#5B42BD" opacity="1" class="">да</text>
-<path d="M1760 1144 L1760 1180 L310 1180 L310 1206" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M450 1250 L610 1250" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M890 1250 L1600 1250" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M1760 1444 L1760 1490 L310 1490 L310 1506" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M450 1550 L610 1550" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M890 1550 L1200 1550 L1200 1700 L1600 1700" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M1920 1700 L1984 1700" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<circle cx="2014" cy="1700" r="28" fill="#FFFFFF" stroke="#5B42BD" stroke-width="5"/>
-<text x="2014" y="1750" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="14" font-weight="650" fill="#766E80" opacity="1" class="">Выезд
-завершён</text>
-<circle cx="1370" cy="950" r="24" fill="#FFFFFF" stroke="#5B42BD" stroke-width="5"/>
-<text x="1370" y="1000" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="14" font-weight="650" fill="#766E80" opacity="1" class="">Отклонена</text>
-<path d="M1330 950 L1346 950" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M1760 1744 L1760 1800 L1330 1800" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 8"/>
-<rect x="72" y="1902" width="2016" height="42" rx="12" fill="#EEE9F8"/>
-<text x="92" y="1928" text-anchor="start" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="13" font-weight="750" fill="#2A165F" opacity="1" class="">Поток</text>
-<text x="152" y="1928" text-anchor="start" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="13" font-weight="450" fill="#766E80" opacity="1" class="">→ задача / решение / событие</text>
-<text x="480" y="1928" text-anchor="start" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="13" font-weight="750" fill="#766E80" opacity="1" class="">Пунктир</text>
-<text x="542" y="1928" text-anchor="start" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="13" font-weight="450" fill="#766E80" opacity="1" class="">— поддерживающая связь с тарифами и отчётностью</text>
-<text x="2010" y="1928" text-anchor="end" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="13" font-weight="550" fill="#766E80" opacity="1" class="">Роли выделены цветом дорожек</text>
+<marker id="arrow-muted" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#958BA1"/></marker>
+<filter id="soft" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#191524" flood-opacity=".07"/></filter>
+<style>text{font-family:Inter, Onest, 'Segoe UI', sans-serif;}</style></defs>
+<rect width="2920" height="1390" fill="#F7F4EC"/>
+<rect width="2920" height="120" fill="#191524"/>
+<text x="66" y="44" text-anchor="start" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="32" font-weight="760" fill="#FFFFFF" opacity="1">Гостиничный бизнес · как это работает в InnStack</text>
+<text x="67" y="77" text-anchor="start" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="15" font-weight="450" fill="#CFC7DD" opacity="1">BPMN 2.0 · фактический процесс поиска, бронирования, управления бронью и отзывами</text>
+<text x="2850" y="42" text-anchor="end" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="13" font-weight="750" fill="#CFC7DD" opacity="1">BPMN 2.0</text>
+<text x="2850" y="66" text-anchor="end" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="12" font-weight="450" fill="#9E93B3" opacity="1">Neosystems · Кейс №2</text>
+<text x="470" y="151" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#5B42BD" opacity="1">01</text>
+<text x="470" y="170" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="13" font-weight="650" fill="#756C80" opacity="1">Вход и поиск</text>
+<text x="960" y="151" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#5B42BD" opacity="1">02</text>
+<text x="960" y="170" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="13" font-weight="650" fill="#756C80" opacity="1">Выбор номера</text>
+<text x="1450" y="151" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#5B42BD" opacity="1">03</text>
+<text x="1450" y="170" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="13" font-weight="650" fill="#756C80" opacity="1">Даты</text>
+<text x="1940" y="151" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#5B42BD" opacity="1">04</text>
+<text x="1940" y="170" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="13" font-weight="650" fill="#756C80" opacity="1">Проверка</text>
+<text x="2430" y="151" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#5B42BD" opacity="1">05</text>
+<text x="2430" y="170" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="13" font-weight="650" fill="#756C80" opacity="1">Бронирование</text>
+<text x="2750" y="151" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#5B42BD" opacity="1">06</text>
+<text x="2750" y="170" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="13" font-weight="650" fill="#756C80" opacity="1">После поездки</text>
+<rect x="60" y="170" width="2740" height="260" rx="0" fill="#FFFFFF" stroke="#D8D0C2"/>
+<rect x="60" y="170" width="210" height="260" fill="#F0EBFF" stroke="#7D65D5" stroke-width="2"/>
+<text x="82" y="208" text-anchor="start" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="19" font-weight="760" fill="#191524" opacity="1">Гость</text>
+<text x="82" y="232" text-anchor="start" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="11" font-weight="500" fill="#756C80" opacity="1">входит · ищет · бронирует</text>
+<line x1="270" y1="170" x2="2800" y2="170" stroke="#D8D0C2" opacity=".65"/>
+<rect x="60" y="430" width="2740" height="260" rx="0" fill="#FFFFFF" stroke="#D8D0C2"/>
+<rect x="60" y="430" width="210" height="260" fill="#EAF3FF" stroke="#427CB5" stroke-width="2"/>
+<text x="82" y="468" text-anchor="start" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="19" font-weight="760" fill="#191524" opacity="1">Веб-клиент</text>
+<text x="82" y="492" text-anchor="start" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="11" font-weight="500" fill="#756C80" opacity="1">React · фильтры · checkout</text>
+<line x1="270" y1="430" x2="2800" y2="430" stroke="#D8D0C2" opacity=".65"/>
+<rect x="60" y="690" width="2740" height="260" rx="0" fill="#FFFFFF" stroke="#D8D0C2"/>
+<rect x="60" y="690" width="210" height="260" fill="#EAF7F1" stroke="#2F7D5B" stroke-width="2"/>
+<text x="82" y="728" text-anchor="start" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="19" font-weight="760" fill="#191524" opacity="1">API</text>
+<text x="82" y="752" text-anchor="start" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="11" font-weight="500" fill="#756C80" opacity="1">FastAPI · JWT · бизнес-правила</text>
+<line x1="270" y1="690" x2="2800" y2="690" stroke="#D8D0C2" opacity=".65"/>
+<rect x="60" y="950" width="2740" height="260" rx="0" fill="#FFFFFF" stroke="#D8D0C2"/>
+<rect x="60" y="950" width="210" height="260" fill="#FFF3E3" stroke="#B77926" stroke-width="2"/>
+<text x="82" y="988" text-anchor="start" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="19" font-weight="760" fill="#191524" opacity="1">PostgreSQL</text>
+<text x="82" y="1012" text-anchor="start" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="11" font-weight="500" fill="#756C80" opacity="1">accounts · bookings · reviews</text>
+<line x1="270" y1="950" x2="2800" y2="950" stroke="#D8D0C2" opacity=".65"/>
+<line x1="700" y1="170" x2="700" y2="1210" stroke="#D8D0C2" opacity=".45"/>
+<line x1="1190" y1="170" x2="1190" y2="1210" stroke="#D8D0C2" opacity=".45"/>
+<line x1="1680" y1="170" x2="1680" y2="1210" stroke="#D8D0C2" opacity=".45"/>
+<line x1="2170" y1="170" x2="2170" y2="1210" stroke="#D8D0C2" opacity=".45"/>
+<line x1="2660" y1="170" x2="2660" y2="1210" stroke="#D8D0C2" opacity=".45"/>
+<circle cx="300" cy="300" r="20" fill="#FFFFFF" stroke="#5B42BD" stroke-width="2"/>
+<rect x="340" y="256" width="280" height="88" rx="16" fill="#FFFFFF" stroke="#7D65D5" stroke-width="2"/>
+<rect x="340" y="256" width="6" height="88" rx="3" fill="#7D65D5"/>
+<text x="480.0" y="306.12" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#191524" opacity="1">Входит в аккаунт</text>
+<rect x="352" y="268" width="70" height="20" rx="6" fill="#7D65D5" opacity=".14"/>
+<text x="387" y="282" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="10" font-weight="800" fill="#7D65D5" opacity="1">GUEST</text>
+<rect x="340" y="516" width="280" height="88" rx="16" fill="#FFFFFF" stroke="#427CB5" stroke-width="2"/>
+<rect x="340" y="516" width="6" height="88" rx="3" fill="#427CB5"/>
+<text x="480.0" y="566.12" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#191524" opacity="1">Форма входа</text>
+<rect x="352" y="528" width="70" height="20" rx="6" fill="#427CB5" opacity=".14"/>
+<text x="387" y="542" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="10" font-weight="800" fill="#427CB5" opacity="1">WEB</text>
+<rect x="340" y="776" width="280" height="88" rx="16" fill="#FFFFFF" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="340" y="776" width="6" height="88" rx="3" fill="#2F7D5B"/>
+<text x="480.0" y="814.12" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#191524" opacity="1">POST /authentication/</text>
+<text x="480.0" y="838.12" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#191524" opacity="1">sessions</text>
+<rect x="352" y="788" width="70" height="20" rx="6" fill="#2F7D5B" opacity=".14"/>
+<text x="387" y="802" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="10" font-weight="800" fill="#2F7D5B" opacity="1">API</text>
+<rect x="340" y="1036" width="280" height="88" rx="16" fill="#FFFFFF" stroke="#B77926" stroke-width="2"/>
+<rect x="340" y="1036" width="6" height="88" rx="3" fill="#B77926"/>
+<text x="480.0" y="1086.12" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#191524" opacity="1">accounts</text>
+<rect x="352" y="1048" width="70" height="20" rx="6" fill="#B77926" opacity=".14"/>
+<text x="387" y="1062" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="10" font-weight="800" fill="#B77926" opacity="1">DB</text>
+<path d="M320 300 L340 300" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M480 344 L480 516" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M480 604 L480 776" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M480 864 L480 1036" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="730" y="256" width="280" height="88" rx="16" fill="#FFFFFF" stroke="#7D65D5" stroke-width="2"/>
+<rect x="730" y="256" width="6" height="88" rx="3" fill="#7D65D5"/>
+<text x="870.0" y="306.12" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#191524" opacity="1">Ищет: город, даты, гости</text>
+<rect x="742" y="268" width="70" height="20" rx="6" fill="#7D65D5" opacity=".14"/>
+<text x="777" y="282" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="10" font-weight="800" fill="#7D65D5" opacity="1">GUEST</text>
+<rect x="730" y="516" width="280" height="88" rx="16" fill="#FFFFFF" stroke="#427CB5" stroke-width="2"/>
+<rect x="730" y="516" width="6" height="88" rx="3" fill="#427CB5"/>
+<text x="870.0" y="566.12" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#191524" opacity="1">Каталог · фильтры · карта</text>
+<rect x="742" y="528" width="70" height="20" rx="6" fill="#427CB5" opacity=".14"/>
+<text x="777" y="542" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="10" font-weight="800" fill="#427CB5" opacity="1">WEB</text>
+<rect x="730" y="776" width="280" height="88" rx="16" fill="#FFFFFF" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="730" y="776" width="6" height="88" rx="3" fill="#2F7D5B"/>
+<text x="870.0" y="814.12" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#191524" opacity="1">GET /rooms</text>
+<text x="870.0" y="838.12" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#191524" opacity="1">GET /rooms/map</text>
+<rect x="742" y="788" width="70" height="20" rx="6" fill="#2F7D5B" opacity=".14"/>
+<text x="777" y="802" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="10" font-weight="800" fill="#2F7D5B" opacity="1">API</text>
+<rect x="730" y="1036" width="280" height="88" rx="16" fill="#FFFFFF" stroke="#B77926" stroke-width="2"/>
+<rect x="730" y="1036" width="6" height="88" rx="3" fill="#B77926"/>
+<text x="870.0" y="1086.12" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#191524" opacity="1">hotels · rooms</text>
+<rect x="742" y="1048" width="70" height="20" rx="6" fill="#B77926" opacity=".14"/>
+<text x="777" y="1062" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="10" font-weight="800" fill="#B77926" opacity="1">DB</text>
+<path d="M620 300 L730 300" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M870 344 L870 516" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M870 604 L870 776" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M870 864 L870 1036" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="1220" y="256" width="280" height="88" rx="16" fill="#FFFFFF" stroke="#7D65D5" stroke-width="2"/>
+<rect x="1220" y="256" width="6" height="88" rx="3" fill="#7D65D5"/>
+<text x="1360.0" y="294.12" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#191524" opacity="1">Открывает номер</text>
+<text x="1360.0" y="318.12" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#191524" opacity="1">и выбирает даты</text>
+<rect x="1232" y="268" width="70" height="20" rx="6" fill="#7D65D5" opacity=".14"/>
+<text x="1267" y="282" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="10" font-weight="800" fill="#7D65D5" opacity="1">GUEST</text>
+<rect x="1220" y="516" width="280" height="88" rx="16" fill="#FFFFFF" stroke="#427CB5" stroke-width="2"/>
+<rect x="1220" y="516" width="6" height="88" rx="3" fill="#427CB5"/>
+<text x="1360.0" y="554.12" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#191524" opacity="1">Страница номера</text>
+<text x="1360.0" y="578.12" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#191524" opacity="1">DateRangePicker</text>
+<rect x="1232" y="528" width="70" height="20" rx="6" fill="#427CB5" opacity=".14"/>
+<text x="1267" y="542" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="10" font-weight="800" fill="#427CB5" opacity="1">WEB</text>
+<rect x="1220" y="776" width="280" height="88" rx="16" fill="#FFFFFF" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="1220" y="776" width="6" height="88" rx="3" fill="#2F7D5B"/>
+<text x="1360.0" y="814.12" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#191524" opacity="1">GET /rooms/{id}</text>
+<text x="1360.0" y="838.12" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#191524" opacity="1">GET /hotels/{id}</text>
+<rect x="1232" y="788" width="70" height="20" rx="6" fill="#2F7D5B" opacity=".14"/>
+<text x="1267" y="802" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="10" font-weight="800" fill="#2F7D5B" opacity="1">API</text>
+<rect x="1220" y="1036" width="280" height="88" rx="16" fill="#FFFFFF" stroke="#B77926" stroke-width="2"/>
+<rect x="1220" y="1036" width="6" height="88" rx="3" fill="#B77926"/>
+<text x="1360.0" y="1086.12" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#191524" opacity="1">room · hotel</text>
+<rect x="1232" y="1048" width="70" height="20" rx="6" fill="#B77926" opacity=".14"/>
+<text x="1267" y="1062" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="10" font-weight="800" fill="#B77926" opacity="1">DB</text>
+<path d="M1010 300 L1220 300" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M1360 344 L1360 516" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M1360 604 L1360 776" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M1360 864 L1360 1036" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="1710" y="256" width="280" height="88" rx="16" fill="#FFFFFF" stroke="#7D65D5" stroke-width="2"/>
+<rect x="1710" y="256" width="6" height="88" rx="3" fill="#7D65D5"/>
+<text x="1850.0" y="306.12" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#191524" opacity="1">Проверяет занятость</text>
+<rect x="1722" y="268" width="70" height="20" rx="6" fill="#7D65D5" opacity=".14"/>
+<text x="1757" y="282" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="10" font-weight="800" fill="#7D65D5" opacity="1">GUEST</text>
+<rect x="1710" y="516" width="280" height="88" rx="16" fill="#FFFFFF" stroke="#427CB5" stroke-width="2"/>
+<rect x="1710" y="516" width="6" height="88" rx="3" fill="#427CB5"/>
+<text x="1850.0" y="554.12" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#191524" opacity="1">preflight: занятые</text>
+<text x="1850.0" y="578.12" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#191524" opacity="1">номера</text>
+<rect x="1722" y="528" width="70" height="20" rx="6" fill="#427CB5" opacity=".14"/>
+<text x="1757" y="542" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="10" font-weight="800" fill="#427CB5" opacity="1">WEB</text>
+<rect x="1710" y="776" width="280" height="88" rx="16" fill="#FFFFFF" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="1710" y="776" width="6" height="88" rx="3" fill="#2F7D5B"/>
+<text x="1850.0" y="814.12" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#191524" opacity="1">GET /bookings/</text>
+<text x="1850.0" y="838.12" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#191524" opacity="1">occupied-room-ids</text>
+<rect x="1722" y="788" width="70" height="20" rx="6" fill="#2F7D5B" opacity=".14"/>
+<text x="1757" y="802" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="10" font-weight="800" fill="#2F7D5B" opacity="1">API</text>
+<rect x="1710" y="1036" width="280" height="88" rx="16" fill="#FFFFFF" stroke="#B77926" stroke-width="2"/>
+<rect x="1710" y="1036" width="6" height="88" rx="3" fill="#B77926"/>
+<text x="1850.0" y="1086.12" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#191524" opacity="1">bookings overlap</text>
+<rect x="1722" y="1048" width="70" height="20" rx="6" fill="#B77926" opacity=".14"/>
+<text x="1757" y="1062" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="10" font-weight="800" fill="#B77926" opacity="1">DB</text>
+<path d="M1500 300 L1710 300" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M1850 344 L1850 516" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M1850 604 L1850 776" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M1850 864 L1850 1036" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<polygon points="2070,752.0 2138.0,820 2070,888.0 2002.0,820" fill="#FFFFFF" stroke="#2F7D5B" stroke-width="2.4"/>
+<text x="2070" y="815.6" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="15" font-weight="750" fill="#191524" opacity="1">Номер</text>
+<text x="2070" y="834.6" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="15" font-weight="750" fill="#191524" opacity="1">свободен?</text>
+<path d="M1990 820 L2002 820" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M2138 820 L2160 820" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="2128.0" y="791.0" width="42" height="25" rx="8" fill="#F7F4EC" stroke="#D8D0C2"/>
+<text x="2149.0" y="808.0" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="13" font-weight="750" fill="#5B42BD" opacity="1">да</text>
+<path d="M2070 752 L2070 560 L1990 560" fill="none" stroke="#756C80" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"  stroke-dasharray="7 8" marker-end="url(#arrow-muted)"/>
+<text x="2130" y="600" text-anchor="start" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="12" font-weight="650" fill="#756C80" opacity="1">нет → другие даты</text>
+<rect x="2210" y="256" width="280" height="88" rx="16" fill="#FFFFFF" stroke="#7D65D5" stroke-width="2"/>
+<rect x="2210" y="256" width="6" height="88" rx="3" fill="#7D65D5"/>
+<text x="2350.0" y="294.12" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#191524" opacity="1">Заполняет гостей</text>
+<text x="2350.0" y="318.12" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#191524" opacity="1">и подтверждает</text>
+<rect x="2222" y="268" width="70" height="20" rx="6" fill="#7D65D5" opacity=".14"/>
+<text x="2257" y="282" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="10" font-weight="800" fill="#7D65D5" opacity="1">GUEST</text>
+<rect x="2210" y="516" width="280" height="88" rx="16" fill="#FFFFFF" stroke="#427CB5" stroke-width="2"/>
+<rect x="2210" y="516" width="6" height="88" rx="3" fill="#427CB5"/>
+<text x="2350.0" y="566.12" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#191524" opacity="1">Checkout</text>
+<rect x="2222" y="528" width="70" height="20" rx="6" fill="#427CB5" opacity=".14"/>
+<text x="2257" y="542" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="10" font-weight="800" fill="#427CB5" opacity="1">WEB</text>
+<rect x="2210" y="776" width="280" height="88" rx="16" fill="#FFFFFF" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="2210" y="776" width="6" height="88" rx="3" fill="#2F7D5B"/>
+<text x="2350.0" y="826.12" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#191524" opacity="1">POST /bookings</text>
+<rect x="2222" y="788" width="70" height="20" rx="6" fill="#2F7D5B" opacity=".14"/>
+<text x="2257" y="802" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="10" font-weight="800" fill="#2F7D5B" opacity="1">API</text>
+<rect x="2210" y="1036" width="280" height="88" rx="16" fill="#FFFFFF" stroke="#B77926" stroke-width="2"/>
+<rect x="2210" y="1036" width="6" height="88" rx="3" fill="#B77926"/>
+<text x="2350.0" y="1074.12" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#191524" opacity="1">INSERT booking</text>
+<text x="2350.0" y="1098.12" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#191524" opacity="1">CONFIRMED</text>
+<rect x="2222" y="1048" width="70" height="20" rx="6" fill="#B77926" opacity=".14"/>
+<text x="2257" y="1062" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="10" font-weight="800" fill="#B77926" opacity="1">DB</text>
+<path d="M2070 300 L2210 300" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M2350 344 L2350 516" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M2350 604 L2350 776" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M2350 864 L2350 1036" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="2620" y="256" width="280" height="88" rx="16" fill="#FFFFFF" stroke="#7D65D5" stroke-width="2"/>
+<rect x="2620" y="256" width="6" height="88" rx="3" fill="#7D65D5"/>
+<text x="2760.0" y="294.12" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#191524" opacity="1">Управляет бронью,</text>
+<text x="2760.0" y="318.12" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#191524" opacity="1">отзывом и избранным</text>
+<rect x="2632" y="268" width="70" height="20" rx="6" fill="#7D65D5" opacity=".14"/>
+<text x="2667" y="282" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="10" font-weight="800" fill="#7D65D5" opacity="1">GUEST</text>
+<rect x="2620" y="516" width="280" height="88" rx="16" fill="#FFFFFF" stroke="#427CB5" stroke-width="2"/>
+<rect x="2620" y="516" width="6" height="88" rx="3" fill="#427CB5"/>
+<text x="2760.0" y="554.12" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#191524" opacity="1">Мои брони</text>
+<text x="2760.0" y="578.12" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#191524" opacity="1">ReviewComposer</text>
+<rect x="2632" y="528" width="70" height="20" rx="6" fill="#427CB5" opacity=".14"/>
+<text x="2667" y="542" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="10" font-weight="800" fill="#427CB5" opacity="1">WEB</text>
+<rect x="2620" y="776" width="280" height="88" rx="16" fill="#FFFFFF" stroke="#2F7D5B" stroke-width="2"/>
+<rect x="2620" y="776" width="6" height="88" rx="3" fill="#2F7D5B"/>
+<text x="2760.0" y="814.12" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#191524" opacity="1">GET/PATCH /bookings</text>
+<text x="2760.0" y="838.12" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#191524" opacity="1">POST /reviews</text>
+<rect x="2632" y="788" width="70" height="20" rx="6" fill="#2F7D5B" opacity=".14"/>
+<text x="2667" y="802" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="10" font-weight="800" fill="#2F7D5B" opacity="1">API</text>
+<rect x="2620" y="1036" width="280" height="88" rx="16" fill="#FFFFFF" stroke="#B77926" stroke-width="2"/>
+<rect x="2620" y="1036" width="6" height="88" rx="3" fill="#B77926"/>
+<text x="2760.0" y="1074.12" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#191524" opacity="1">UPDATE booking</text>
+<text x="2760.0" y="1098.12" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="18" font-weight="650" fill="#191524" opacity="1">INSERT review / favorite</text>
+<rect x="2632" y="1048" width="70" height="20" rx="6" fill="#B77926" opacity=".14"/>
+<text x="2667" y="1062" text-anchor="middle" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="10" font-weight="800" fill="#B77926" opacity="1">DB</text>
+<path d="M2490 300 L2620 300" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M2760 344 L2760 516" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M2760 604 L2760 776" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M2760 864 L2760 1036" fill="none" stroke="#5B42BD" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="60" y="1240" width="2800" height="70" rx="14" fill="#EEE9F8"/>
+<text x="84" y="1268" text-anchor="start" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#2A165F" opacity="1">Реализованные участники</text>
+<text x="250" y="1268" text-anchor="start" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="13" font-weight="550" fill="#756C80" opacity="1">гость · веб-клиент · FastAPI · PostgreSQL</text>
+<text x="84" y="1290" text-anchor="start" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="12" font-weight="500" fill="#756C80" opacity="1">Роли администратора и менеджера в текущей кодовой базе отсутствуют</text>
+<text x="2834" y="1268" text-anchor="end" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="12" font-weight="550" fill="#756C80" opacity="1">source: innstack backend + frontend</text>
+<circle cx="2100" cy="1300" r="12" fill="#FFFFFF" stroke="#5B42BD" stroke-width="2"/>
+<text x="2120" y="1305" text-anchor="start" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#756C80" opacity="1">старт</text>
+<circle cx="2200" cy="1300" r="12" fill="#FFFFFF" stroke="#5B42BD" stroke-width="5"/>
+<text x="2220" y="1305" text-anchor="start" font-family="Inter, Onest, 'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#756C80" opacity="1">конец</text>
 </svg>
